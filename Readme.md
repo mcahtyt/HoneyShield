@@ -13,7 +13,7 @@ A lightweight Web Application Firewall (WAF) and interactive **Honeypot Web Shel
 No external dependencies are required (Python 3.8+ is sufficient):
 
 ```bash
-git clone https://github.com
+git clone https://github.com/mcahtyt/HoneyShield/
 cd python-honeypot-waf
 python main.py
 ```
