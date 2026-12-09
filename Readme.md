@@ -14,7 +14,7 @@ No external dependencies are required (Python 3.8+ is sufficient):
 
 ```bash
 git clone https://github.com/mcahtyt/HoneyShield/
-cd python-honeypot-waf
+cd HoneyShield
 python main.py
 ```
 
