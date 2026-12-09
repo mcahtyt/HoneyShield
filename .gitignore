@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+banned_ips.json
+security_alerts.log
+honeypot_captures.log
